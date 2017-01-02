@@ -9,5 +9,5 @@ Welcome to the design-resource wiki!
 
 > "if mouth eating ass thing, what things for the ass do? Close it."
 
-Writter Man: I mean the ass.
-OCTOCat: No, I said you close yOUR MOUTH!
+* Writter Man: I mean the ass.
+* OCTOCat: No, I said you close yOUR MOUTH!
